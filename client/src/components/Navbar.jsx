@@ -45,12 +45,12 @@ export default function Navbar() {
               );
             })}
 
-            <Link
+            {/* <Link
               to="/admin"
               className="ml-4 px-4 py-2 rounded text-sm font-mono font-bold bg-cyber-purple text-white hover:bg-purple-500 transition-all duration-200 shadow-cyber-purple"
             >
               + Add Entry
-            </Link>
+            </Link> */}
           </div>
 
           {/* Mobile menu toggle */}
